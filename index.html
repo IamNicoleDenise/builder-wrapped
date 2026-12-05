@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1b1038">
+  <title>My Builder Wrapped</title>
+  <meta name="description" content="An interactive, privacy-aware year-in-review for people who build.">
+  <meta property="og:title" content="My Builder Wrapped">
+  <meta property="og:description" content="Your year. Your projects. Your story.">
+  <meta property="og:image" content="https://iamnicoledenise.github.io/builder-wrapped/assets/social-preview.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand" id="brand">BUILDER WRAPPED</div>
+      <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+      <div class="count" id="count">1 / 1</div>
+    </header>
+    <main class="deck" id="deck"></main>
+    <nav class="controls" aria-label="Story navigation">
+      <button class="navbtn" id="prev" type="button">← Back</button>
+      <div class="dots" id="dots" aria-label="Choose a slide"></div>
+      <button class="navbtn" id="next" type="button">Next →</button>
+    </nav>
+    <div class="sr-only" aria-live="polite" id="announcement"></div>
+  </div>
+  <noscript>This interactive story needs JavaScript enabled.</noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
