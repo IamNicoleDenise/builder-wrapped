@@ -6,6 +6,8 @@ My Builder Wrapped is a reusable, interactive year-in-review for people who buil
 
 ![My Builder Wrapped fictional demo](assets/demo-preview.png)
 
+▶️ **Watch the walkthrough:** [My 2026 Builder Wrapped on YouTube](https://youtu.be/NrxpVzUayZ0)
+
 ## Live demo
 
 Open `index.html` locally or publish the repository with GitHub Pages. The included **Jordan Lee** experience is fictional and exists only to demonstrate the format.
